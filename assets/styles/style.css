@@ -1,0 +1,228 @@
+@import url("./global.css");
+
+body {
+    background-color: var(--color-creme);
+    color: var(--color-escuro);
+    font-family: var(--font-body);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-escuro);
+    padding: 16px 80px;
+    border-bottom: 1px solid var(--color-dourado);
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-header img {
+    width: 56px;
+    height: 56px;
+}
+
+.logo-header span {
+    font-family: var(--font-title);
+    font-size: 28px;
+    color: var(--color-creme);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+.menu a {
+    color: var(--color-creme);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+
+.inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    background-color: var(--color-vinho);
+    padding: 60px 80px;
+}
+
+.inicio-texto {
+    width: 45%;
+}
+
+.logo-lua {
+    width: 180px;
+    margin-bottom: 16px;
+}
+
+.titulo-ember {
+    font-family: var(--font-title);
+    font-size: 84px;
+    color: var(--color-branco);
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    color: var(--color-creme);
+    margin-bottom: 28px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--color-dourado);
+    color: var(--color-escuro);
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-size: 15px;
+}
+
+.inicio-imagem {
+    width: 50%;
+}
+
+.inicio-imagem img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid var(--color-dourado);
+}
+
+/* SOBRE (fundo creme para dar contraste com o início) */
+.sobre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    background-color: var(--color-creme);
+    color: var(--color-escuro);
+    padding: 80px;
+}
+
+.sobre-imagem {
+    width: 48%;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid var(--color-dourado);
+}
+
+.sobre-texto {
+    width: 48%;
+}
+
+.sobre-subtitulo {
+    color: var(--color-dourado);
+    font-size: 16px;
+}
+
+.sobre-texto h2 {
+    font-family: var(--font-title);
+    font-size: 52px;
+    color: var(--color-vinho);
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* CARDÁPIO (fundo vinho com cards brancos) */
+.cardapio {
+    background-color: var(--color-vinho);
+    padding: 80px;
+}
+
+.cardapio h2 {
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-title);
+    font-size: 52px;
+    color: var(--color-branco);
+    margin-bottom: 40px;
+}
+
+.cardapio-linha {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.prato {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 50%;
+    background-color: var(--color-branco);
+    border: 1px solid var(--color-dourado);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.prato img {
+    width: 160px;
+    height: 160px;
+    border-radius: 8px;
+}
+
+.prato-texto h3 {
+    font-size: 18px;
+    color: var(--color-escuro);
+    margin-bottom: 8px;
+}
+
+.prato-texto p {
+    font-size: 13px;
+    color: var(--color-texto);
+    margin-bottom: 12px;
+}
+
+.prato-texto span {
+    font-size: 16px;
+    color: var(--color-vinho);
+}
+
+/* RODAPÉ */
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: var(--color-escuro);
+    color: var(--color-creme);
+    padding: 50px 80px;
+}
+
+.rodape h3 {
+    font-size: 18px;
+    color: var(--color-dourado);
+    margin-bottom: 14px;
+}
+
+.rodape li {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.sem-ponto {
+    list-style: none;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}

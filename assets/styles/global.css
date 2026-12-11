@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-creme: #F6F1E9;
+    --color-vinho: #5B1E24;
+    --color-dourado: #C49A6C;
+    --color-branco: #FFFFFF;
+    --color-escuro: #7e3623;
+    --color-texto: #5C534E;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+}
