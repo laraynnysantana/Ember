@@ -99,7 +99,7 @@ header {
     border: 2px solid var(--color-dourado);
 }
 
-/* SOBRE (fundo creme para dar contraste com o início) */
+
 .sobre {
     display: flex;
     justify-content: space-between;
@@ -141,7 +141,7 @@ header {
     margin-bottom: 16px;
 }
 
-/* CARDÁPIO (fundo vinho com cards brancos) */
+
 .cardapio {
     background-color: var(--color-vinho);
     padding: 80px;
@@ -197,7 +197,7 @@ header {
     color: var(--color-vinho);
 }
 
-/* RODAPÉ */
+
 .rodape {
     display: flex;
     justify-content: space-between;
